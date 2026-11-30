@@ -39,7 +39,7 @@
 - **Captain Studio.exe** : application Windows pour éditer les pages, switches, LED, écran et
   commandes MIDI de la pédale, en direct, avec moniteur MIDI, base d'appareils MIDI et
   formation MIDI intégrée (8 langues).
-- **Firmware Studio mode 0.9.0** : firmware CircuitPython qui permet l'édition en direct par USB
+- **Firmware Studio mode 0.9.4** : firmware CircuitPython qui permet l'édition en direct par USB
   MIDI. Il s'installe, et se désinstalle, depuis la page **Firmware** de l'application.
 
 ### Matériel
@@ -54,13 +54,13 @@ Dans **[Releases](../../releases/latest)** :
 
 | Fichier | Contenu |
 |---|---|
-| `CaptainStudio-1.0.0-win64.zip` | L'application (Windows 10/11, 64 bits) |
-| `CaptainStudio-Firmware-0.9.0.zip` | Le firmware seul (archive ; il est déjà inclus dans l'application) |
+| `CaptainStudio-1.1.0-win64.zip` | L'application (Windows 10/11, 64 bits) |
+| `CaptainStudio-Firmware-0.9.4.zip` | Le firmware seul (archive ; il est déjà inclus dans l'application) |
 | `SHA256SUMS.txt` | Empreintes pour vérifier les téléchargements |
 
 ### Installation
 
-1. Décompressez `CaptainStudio-1.0.0-win64.zip` où vous voulez (gardez **tout** le dossier).
+1. Décompressez `CaptainStudio-1.1.0-win64.zip` où vous voulez (gardez **tout** le dossier).
 2. Lancez `Captain Studio.exe`. L'application n'est pas signée : Windows SmartScreen peut afficher
    un avertissement (« Informations complémentaires » → « Exécuter quand même »).
 3. **Avant toute chose, faites une sauvegarde** de votre pédale (menu Fichier → « Sauvegarde complète du
@@ -95,7 +95,7 @@ Vous pouvez ouvrir une *issue*, mais aucun support ni correctif n'est garanti.
 - **Captain Studio.exe**: a Windows app to edit the pedal's pages, switches, LEDs, screen and MIDI
   commands live, with a MIDI monitor, a MIDI device database and a built-in MIDI course
   (8 languages).
-- **Studio mode firmware 0.9.0**: a CircuitPython firmware that enables live editing over USB
+- **Studio mode firmware 0.9.4**: a CircuitPython firmware that enables live editing over USB
   MIDI. It is installed, and removed, from the app's **Firmware** page.
 
 ### Hardware
@@ -109,13 +109,13 @@ From **[Releases](../../releases/latest)**:
 
 | File | Contents |
 |---|---|
-| `CaptainStudio-1.0.0-win64.zip` | The app (Windows 10/11, 64-bit) |
-| `CaptainStudio-Firmware-0.9.0.zip` | The firmware alone (archive; already included in the app) |
+| `CaptainStudio-1.1.0-win64.zip` | The app (Windows 10/11, 64-bit) |
+| `CaptainStudio-Firmware-0.9.4.zip` | The firmware alone (archive; already included in the app) |
 | `SHA256SUMS.txt` | Checksums to verify the downloads |
 
 ### Install
 
-1. Unzip `CaptainStudio-1.0.0-win64.zip` anywhere (keep the **whole** folder).
+1. Unzip `CaptainStudio-1.1.0-win64.zip` anywhere (keep the **whole** folder).
 2. Run `Captain Studio.exe`. The app is not code-signed, so Windows SmartScreen may warn you
    ("More info" → "Run anyway").
 3. **First, back up your pedal** (File menu → full drive backup) and keep Paint Audio's official
